@@ -9,7 +9,7 @@
 | 5 | **list_issues** | Retrieve the current list of compiler / linter errors and warnings that Qt Creator knows about. |
 | 6 | **list_project_files** | List every source/header/resource file that belongs to a particular Qt project file. |
 | 7 | **open_project** | Open a Qt project file so that subsequent operations (build, list‑issues, etc.) act on it. |
-| 8 | **python** | Run a short piece of Python code in a sandbox and get the result back. |
+| 8 | **python** | Run a short piece of Python code and get the result back. |
 | 9 | **read_file** | Read a portion (or the whole) of a file, line‑by‑line, up to 250 lines at a time. |
 | 10 | **regex_search** | Perform a fast, regex‑based search across the code base and return matching file‑line snippets. |
 | 11 | **run_project** | Execute the built Qt application and capture its standard output. |
